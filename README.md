@@ -2,6 +2,14 @@
 
 A reproducible statistical analysis of attrition among 1,470 employees in the IBM HR Analytics dataset. The notebook uses logistic regression to examine associations and Gaussian mixture models (GMM) to profile employee groups.
 
+## Project credits
+
+- **Researcher** · Hyunjoon Kim, Kookmin University
+- **Major** · Department of Commerce and Finance
+- **Second major** · Department of AI, Big Data & Management
+- **Faculty advisor** · Yeojin Chung, Professor, Department of AI, Big Data & Management, Kookmin University
+- **Project period** · September–December 2025
+
 ## Findings
 
 | Result | Observed value |
