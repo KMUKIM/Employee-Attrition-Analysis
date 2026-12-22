@@ -10,21 +10,38 @@ A reproducible statistical analysis of attrition among 1,470 employees in the IB
 - **Faculty advisor** · Yeojin Chung, Professor, Department of AI, Big Data & Management, Kookmin University
 - **Project period** · September–December 2025
 
-## Findings
+## Key findings
 
 | Result | Observed value |
 | --- | --- |
 | Overall attrition | 237 of 1,470 employees (16.1%) |
-| Job Level 1 attrition | 52.6% with overtime vs. 15.8% without overtime |
-| Job Level 1 overtime odds ratio | 5.92 |
+| Level 1 with overtime | 82 of 156 employees (52.6%) |
+| Level 1 without overtime | 61 of 387 employees (15.8%) |
+| Level 1 overtime odds ratio | 5.92 (95% CI 3.90–8.98) |
+| Cluster 2 attrition | 103 of 299 employees (34.45%) |
+| Cluster 3 attrition | 24 of 117 employees (20.51%) |
+| Attrition at involvement score 4 | Cluster 2: 6 of 31 (19.4%). Cluster 3: 1 of 10 (10.0%). |
 | GMM model selection | Six clusters by BIC and nine by AIC |
-| Attrition in the two overtime clusters | 34.45% in Cluster 2 and 20.51% in Cluster 3 |
 
-These results describe associations in one dataset. The analysis does not establish causation or validate an individual employee risk score.
+All employees in Clusters 2 and 3 worked overtime. These comparisons describe associations in the dataset. They cannot establish causes or validate an individual attrition score.
+
+## Results visualizations
+
+### Overtime and attrition by job level
+
+![Grouped bars showing observed attrition with and without overtime at each job level. The largest gap is at Level 1.](figures/overtime-by-job-level.png)
+
+### Attrition by GMM cluster
+
+![Attrition rates and sample sizes for the six clusters. Clusters 2 and 3 are highlighted as the overtime groups.](figures/attrition-by-cluster.png)
+
+### Job involvement in the two overtime clusters
+
+![The job involvement score distributions and the observed attrition rate at each score for Clusters 2 and 3.](figures/job-involvement-by-cluster.png)
 
 ## What's included
 
-- [Analysis notebook](employee_attrition_analysis.ipynb) — exploratory charts, logistic regression and VIF diagnostics, overtime interactions, GMM cluster profiling, job involvement analysis, and 16 reproduction checks.
+- [Analysis notebook](employee_attrition_analysis.ipynb) — exploratory charts, logistic regression and VIF diagnostics, overtime interactions, GMM cluster profiling, job involvement analysis, and 16 numerical checks.
 - [Employee Attrition.csv](Employee%20Attrition.csv) — the sole input. See the notebook for the IBM variables and inclusion criteria.
 - [requirements.txt](requirements.txt) — packages used to run the notebook.
 
@@ -37,4 +54,4 @@ python -m pip install -r requirements.txt
 python -m jupyter lab employee_attrition_analysis.ipynb
 ```
 
-Select **Kernel → Restart Kernel and Run All Cells**. The last cell compares the computed statistics with the rounded values from the original presentation and supplementary material. The original supplement included an external HR table absent from the IBM CSV. The notebook shows the analogous IBM job involvement and satisfaction breakdowns.
+Select **Kernel → Restart Kernel and Run All Cells**. The last cell compares the computed statistics with the rounded reference values. The original supplement included an external HR table absent from the IBM CSV. The notebook shows the analogous IBM job involvement and satisfaction breakdowns.
