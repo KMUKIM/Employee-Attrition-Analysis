@@ -55,3 +55,14 @@ python -m jupyter lab employee_attrition_analysis.ipynb
 ```
 
 Select **Kernel → Restart Kernel and Run All Cells**. The last cell compares the computed statistics with the rounded reference values. The original supplement included an external HR table absent from the IBM CSV. The notebook shows the analogous IBM job involvement and satisfaction breakdowns.
+
+## Dataset source and license
+
+This project uses **IBM HR Analytics Employee Attrition & Performance**, a fictional sample dataset created by IBM data scientists. The repository's [Employee Attrition.csv](Employee%20Attrition.csv) is byte-for-byte identical to the CSV in IBM's example project. [IBM sample CSV](https://github.com/IBM-Labs/employee-attrition-aif360/blob/master/data/emp_attrition.csv) · [Kaggle dataset](https://www.kaggle.com/datasets/pavansubhasht/ibm-hr-analytics-attrition-dataset)
+
+IBM's [dataset license notice](https://github.com/IBM-Labs/employee-attrition-aif360#dataset-license-details) specifies the following licenses.
+
+- **Database** · [Open Data Commons Open Database License 1.0 (ODbL 1.0)](https://opendatacommons.org/licenses/odbl/1-0/)
+- **Database contents** · [Open Data Commons Database Contents License 1.0 (DbCL 1.0)](https://opendatacommons.org/licenses/dbcl/1-0/)
+
+Both licenses permit commercial use subject to their terms. The ODbL requires attribution for public use and retention of applicable notices on redistribution. Its share-alike provisions apply when a derivative database is used publicly. This project uses the data for academic analysis.
