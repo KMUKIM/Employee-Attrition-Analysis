@@ -9,7 +9,7 @@ A reproducible statistical analysis of attrition among 1,470 employees in the IB
 - **Second major** · Department of AI, Big Data & Management
 - **Faculty advisor** · Yeojin Chung, Professor, Department of AI, Big Data & Management, Kookmin University
 - **Project period** · September–December 2025
-- **Presentation Materials** · [Presentation-Materials-Employee-Attrition-Analysis]([https://drive.google.com/file/d/1ExPXc2akUSD0dnTybhAtaBukP4PXF5XD/view?usp=sharing])
+- **Presentation Materials** · [Presentation-Materials-Employee-Attrition-Analysis](https://drive.google.com/file/d/10IMWJt-2THVBIXxrQeh12yiUaYUWte9N/view?usp=sharing)
 ## Key findings
 
 | Result | Observed value |
